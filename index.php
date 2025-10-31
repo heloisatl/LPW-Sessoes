@@ -17,7 +17,7 @@ include_once(__DIR__ . "/view/include/menu.php");
         <div class="col-12">
             <div class="jumbotron bg-light p-5 rounded">
                 <h1 class="display-4">🍇 Mercadinho PHP - Sistema de Sessões</h1>
-                <p class="lead">Bem-vindo ao sistema de gerenciamento de sessões! Aqui você pode praticar as 4 operações básicas com sessões em PHP.</p>
+                <p class="lead">Bem-vindo ao sistema de gerenciamento de sessões que merece um A!!! Aqui você pode praticar as 4 operações básicas com sessões em PHP. </p>
                 <hr class="my-4">
                 
                 <?php if($temSessao && $valorAtual): ?>
